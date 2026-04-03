@@ -35,3 +35,9 @@ Route::get('/clear-cache', function () {
 
     return 'All caches (config, route, view, application) have been cleared!';
 });
+
+Route::get('/ForceJsonResponse', function () {
+    Artisan::call('make:middleware ForceJsonResponse');
+
+    return 'make:middleware ForceJsonResponse - done!';
+});
