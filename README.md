@@ -14,7 +14,7 @@ This is a full-stack social media application built as part of a job assessment 
 
 ## 📹 Video Walkthrough
 
-- Video Link: 
+- Video Link: https://youtu.be/u6_cMFcRCjI
 
 ---
 
